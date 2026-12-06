@@ -165,6 +165,10 @@ export const QUOTES: Quote[] = [
     {
         quote: "Hard to complain from this five-star hotel.",
         attribution: "Mac Miller"
+    },
+    {
+        quote: "Your teachers / Are all that you perceive ... experience ... love or hate, need or fear.",
+        attribution: "Parable of the Sower"
     }
 ]
 

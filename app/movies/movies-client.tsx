@@ -13,12 +13,14 @@ const COLLAGE_SIZES = "(max-width: 767px) 50vw, 33vw";
 const gr = (q: string) => `https://www.goodreads.com/search?q=${encodeURIComponent(q)}`;
 const CURRENT_READS: [string | null, string, string][] = [
     ["/reads/latheheaven.jpg", "The Lathe of Heaven", gr("The Lathe of Heaven Ursula Le Guin")],
-    ["/reads/sower.png", "Parable of the Sower", gr("Parable of the Sower Octavia Butler")],
 ];
 const QUEUED_READS: [string | null, string, string][] = [
     ["/reads/dispossessed.png", "The Dispossessed", gr("The Dispossessed Ursula Le Guin")],
     ["/reads/plowdeadbones.jpg", "Drive Your Plow Over the Bones of the Dead", gr("Drive Your Plow Over the Bones of the Dead Olga Tokarczuk")],
     ["/reads/withonevoice.jpeg", "With One Voice: Mandarin’s Conquest of China", gr("With One Voice Mandarin's Conquest of China Jeffrey Weng")],
+    ["/reads/kin.png", "Kin", gr("Kin Tayari Jones")],
+    ["/reads/daysofloveandrage.png", "Days of Love and Rage", gr("Days of Love and Rage Anand Gopal")],
+    ["/reads/talents.png", "Parable of the Talents", gr("Parable of the Talents Octavia Butler")],
 ];
 const ABANDONED_READS: [string | null, string, string][] = [
     ["/reads/less.webp", "Less, Andrew Sean Greer", gr("Less Andrew Sean Greer")],
@@ -30,6 +32,7 @@ const WAKE_UP_READS: [string | null, string, string][] = [
     ["/reads/disappointingaffirmations.jpg", "Disappointing Affirmations: Unfollow Your Dreams", gr("Disappointing Affirmations Unfollow Your Dreams Dave Tarnowski")],
 ];
 const RECENT_READS: [string | null, string, string][] = [
+    ["/reads/sower.png", "Parable of the Sower", gr("Parable of the Sower Octavia Butler")],
     ["/reads/exhalation.jpg", "Exhalation", gr("Exhalation Ted Chiang")],
     ["/reads/1984.png", "1984", gr("1984 George Orwell")],
     ["/reads/weaponsofmath.png", "Weapons of Math Destruction", gr("Weapons of Math Destruction Cathy O'Neil")],
@@ -257,7 +260,7 @@ export default function moviesPage(){
                     </div>
 
                    <section id="queued-reads" className="mt-15">
-                        <h2 className="text-4xl font-light mb-6">queued reads</h2>
+                        <h2 className="text-4xl font-light mb-6">books I want to read</h2>
                         <div className="flex flex-wrap items-end gap-6 justify-start">
                             {QUEUED_READS.map(([src, title, href]) => (
                                 <Book key={title} src={src} title={title} href={href} />
